@@ -1,21 +1,50 @@
+import { Metadata } from 'next';
 import {
   Accordion,
   AccordionContent,
   AccordionItem,
   AccordionTrigger,
 } from '@/components/ui/accordion';
-import { faqs } from '@/lib/constants';
+
+export const metadata: Metadata = {
+    title: 'Jiu Jitsu Blog: Expert Training Tips, Self-Defense, and Katy Community News',
+};
+
+const faqs = [
+    {
+        question: "Can I submit an article or suggest a topic for the blog?",
+        answer: "We encourage community involvement! Please use our Contact Us page to submit content suggestions or inquire about guest contributions."
+    }
+];
 
 export default function BlogPage() {
+    const jsonLd = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "Can I submit an article or suggest a topic for the blog?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "We encourage community involvement! Please use our Contact Us page to submit content suggestions or inquire about guest contributions."
+                }
+            }
+        ]
+    };
   return (
     <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
       <div className="container mx-auto px-4 py-16 sm:py-24">
         <div className="text-center">
           <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
-            Blog
+            Jiu Jitsu Insights and Training Articles: The Reign BJJ Blog
           </h1>
           <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-            News, articles, and insights from the team.
+            Dive into our blog for expert Jiu Jitsu insights, technique breakdowns, fitness tips, and community news. We cover topics ranging from self-defense strategies and weight loss optimization to interviews with competitors and coverage of local tournaments. Our goal is to provide valuable, free educational content to support both current students and those new to the world of martial arts.
           </p>
         </div>
         <div className="mt-16 text-center">
@@ -28,9 +57,6 @@ export default function BlogPage() {
             <h2 className="font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
               Frequently Asked Questions
             </h2>
-            <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-              Have questions? We have answers.
-            </p>
           </div>
           <Accordion type="single" collapsible className="mt-12 w-full">
             {faqs.map((faq, index) => (

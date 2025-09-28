@@ -1,6 +1,7 @@
+import { Metadata } from 'next';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { placeholderImages } from '@/lib/placeholder-images';
-import { programs, faqs } from '@/lib/constants';
+import { programs } from '@/lib/constants';
 import { CheckCircle } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -11,6 +12,10 @@ import {
     AccordionItem,
     AccordionTrigger,
   } from '@/components/ui/accordion';
+
+export const metadata: Metadata = {
+    title: 'Specialized Jiu Jitsu & Grappling Programs in Katy for All Ages and Levels',
+};
 
 const programDetails = {
     'BJJ Fundamentals': {
@@ -33,16 +38,65 @@ const programDetails = {
 
 type ProgramTitle = keyof typeof programDetails;
 
+const faqs = [
+    {
+        question: "Are there different pricing tiers for the programs?",
+        answer: "Yes, our group memberships range from one class per week ($129/month) to unlimited classes ($199/month), with Private Lessons available at $170 per session."
+    },
+    {
+        question: "How does the training help members prepare for competition?",
+        answer: "We offer a dedicated Competition Training program with customized fitness, key nutrition strategies, and coaching from a World Champion Black Belt."
+    },
+    {
+        question: "Do you offer a trial for prospective students?",
+        answer: "Yes, prospective students are encouraged to book a trial class to experience the training and community firsthand."
+    }
+];
+
 export default function ProgramsPage() {
+    const jsonLd = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+            {
+                "@type": "Question",
+                "name": "Are there different pricing tiers for the programs?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, our group memberships range from one class per week ($129/month) to unlimited classes ($199/month), with Private Lessons available at $170 per session. [2]"
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "How does the training help members prepare for competition?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "We offer a dedicated Competition Training program with customized fitness, key nutrition strategies, and coaching from a World Champion Black Belt. [1]"
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Do you offer a trial for prospective students?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes, prospective students are encouraged to book a trial class to experience the training and community firsthand."
+                }
+            }
+        ]
+    };
   return (
     <>
+    <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+    />
     <div className="container mx-auto max-w-7xl px-4 py-16 sm:py-24">
       <div className="text-center">
         <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
-          Our Programs
+          Specialized Jiu Jitsu and Grappling Programs in Katy, TX
         </h1>
         <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-          A path for every practitioner. From your first day on the mats to the world championship stage.
+          Reign BJJ is the first academy in Southwest Texas to offer our unique brand of Jiu Jitsu, providing the highest-quality training in Katy. We offer comprehensive programs that cater to every goal: from fundamental training for beginners, through specialized Kids, Homeschool, and Adult programs, to elite Competition Training and high-value Private Lessons. Our focus is helping our members lose weight, build fitness, and prepare for competition.
         </p>
       </div>
 
@@ -111,9 +165,6 @@ export default function ProgramsPage() {
             <h2 className="font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
               Frequently Asked Questions
             </h2>
-            <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-              Have questions? We have answers.
-            </p>
           </div>
           <Accordion type="single" collapsible className="mt-12 w-full">
             {faqs.map((faq, index) => (
