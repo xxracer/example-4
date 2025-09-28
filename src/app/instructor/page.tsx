@@ -12,7 +12,7 @@ const achievements = [
 ];
 
 export default function InstructorPage() {
-  const instructorImage = placeholderImages.find(p => p.id === 'instructor-pablo');
+  const instructorImage = placeholderImages.find(p => p.id === 'instructor-moon');
   const teachingImage = placeholderImages.find(p => p.id === 'instructor-teaching');
 
   return (

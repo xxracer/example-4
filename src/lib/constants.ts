@@ -11,9 +11,15 @@ export const navLinks = [
       { href: '/programs/private', label: 'Private Lessons' },
     ],
   },
-  { href: '/schedule', label: 'Schedule' },
-  { href: '/instructor', label: 'Instructors' },
-  { href: '/facility', label: 'Our Facility' },
+  {
+    label: 'Schedule',
+    href: '/schedule',
+    subLinks: [
+        { href: '/schedule', label: 'Class Schedule' },
+        { href: '/instructors', label: 'Instructors' },
+        { href: '/facility', label: 'Our Facility' },
+    ]
+  },
   {
     label: 'More',
     href: '#',
@@ -75,4 +81,42 @@ export const faqs = [
       question: "Where is the best BJJ gym near me?",
       answer: "You've found it! Reign BJJ offers world-class instruction from champion Professor Moon Kim in a state-of-the-art facility. Our gym is conveniently located to serve the local community. Book a free trial to see why we are the top choice for BJJ training in the area."
     }
+];
+
+export const instructors = [
+  {
+    name: 'Professor Pablo Silva',
+    title: 'Black Belt',
+    imageId: 'instructor-pablo'
+  },
+  {
+    name: 'Professor Moon Kim',
+    title: 'Head Coach/1st Degree Black Belt',
+    imageId: 'instructor-moon'
+  },
+  {
+    name: 'Professor Lucho Silva',
+    title: '2nd Degree Black Belt',
+    imageId: 'instructor-lucho'
+  },
+  {
+    name: 'Professor Oleg Rudnev "Cooper"',
+    title: '1st Degree Black Belt',
+    imageId: 'instructor-oleg'
+  },
+  {
+    name: 'Coach Nelson Beltran',
+    title: 'Brown Belt',
+    imageId: 'instructor-nelson'
+  },
+  {
+    name: 'Coach Daniel Black',
+    title: 'Brown Belt/Wrestling Coach',
+    imageId: 'instructor-daniel'
+  },
+  {
+    name: 'Coach Demichael Franklin',
+    title: 'Wrestling Coach',
+    imageId: 'instructor-demichael'
+  }
 ];

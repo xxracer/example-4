@@ -7,9 +7,9 @@
       "imageHint": "jiu-jitsu match"
     },
     {
-      "id": "instructor-pablo",
-      "description": "Portrait of head instructor Pablo Silva, a confident and friendly BJJ black belt.",
-      "imageUrl": "https://images.unsplash.com/photo-1698505419829-2fed49edf06b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFydGlhbCUyMGFydHMlMjBpbnN0cnVjdG9yfGVufDB8fHx8MTc1OTA3Njg4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "id": "instructor-moon",
+      "description": "Portrait of head instructor Moon Kim, a confident and friendly BJJ black belt.",
+      "imageUrl": "https://images.unsplash.com/photo-1550759807-50dc0b381a1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXJ0aWFsJTIwYXJ0cyUyMGluc3RydWN0b3J8ZW58MHx8fHwxNzU5MDc2ODg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "martial arts instructor"
     },
     {
@@ -21,7 +21,7 @@
     {
       "id": "program-advanced",
       "description": "Two advanced BJJ practitioners sparring in gis.",
-      "imageUrl": "https://images.unsplash.com/photo-1680022550327-84d2a39c9328?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxCSkolMjBzcGFycmluZ3xlbnwwfHx8fDE3NTkwNzY4ODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageUrl": "https://images.unsplash.com/photo-1680022550328-84d2a39c9328?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxCSkolMjBzcGFycmluZ3xlbnwwfHx8fDE3NTkwNzY4ODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "BJJ sparring"
     },
     {
@@ -38,9 +38,45 @@
     },
     {
       "id": "instructor-teaching",
-      "description": "Instructor Pablo Silva demonstrating a technique to a student.",
+      "description": "Instructor demonstrating a technique to a student.",
       "imageUrl": "https://images.unsplash.com/photo-1594070429314-c5f882cd8e51?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxCSkolMjBpbnN0cnVjdGlvbnxlbnwwfHx8fDE3NTkwNzY4ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
       "imageHint": "BJJ instruction"
+    },
+    {
+      "id": "instructor-pablo",
+      "description": "Portrait of instructor Pablo Silva.",
+      "imageUrl": "https://images.unsplash.com/photo-1608583252022-09323426b8b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYXJ0aWFsJTIwYXJ0cyUyMGluc3RydWN0b3J8ZW58MHx8fHwxNzU5MDc2ODg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "martial arts instructor"
+    },
+    {
+      "id": "instructor-lucho",
+      "description": "Portrait of instructor Lucho Silva.",
+      "imageUrl": "https://images.unsplash.com/photo-1550759807-50dc0b381a1e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxtYXJ0aWFsJTIwYXJ0cyUyMGluc3RydWN0b3J8ZW58MHx8fHwxNzU5MDc2ODg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "martial arts instructor"
+    },
+    {
+      "id": "instructor-oleg",
+      "description": "Portrait of instructor Oleg Rudnev.",
+      "imageUrl": "https://images.unsplash.com/photo-1608583252022-09323426b8b6?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxtYXJ0aWFsJTIwYXJ0cyUyMGluc3RydWN0b3J8ZW58MHx8fHwxNzU5MDc2ODg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "martial arts instructor"
+    },
+    {
+      "id": "instructor-nelson",
+      "description": "Portrait of coach Nelson Beltran.",
+      "imageUrl": "https://images.unsplash.com/photo-1529025147382-f2d265c8149c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjb2FjaHxlbnwwfHx8fDE3NTkwNzc3NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "coach"
+    },
+    {
+      "id": "instructor-daniel",
+      "description": "Portrait of coach Daniel Black.",
+      "imageUrl": "https://images.unsplash.com/photo-1623950851918-116ba38150d2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHx3cmVzdGxpbmclMjBjb2FjaHxlbnwwfHx8fDE3NTkwNzc3NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wrestling coach"
+    },
+    {
+      "id": "instructor-demichael",
+      "description": "Portrait of coach Demichael Franklin.",
+      "imageUrl": "https://images.unsplash.com/photo-1639064978688-7e94766fc63a?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx3cmVzdGxpbmclMjBjb2FjaHxlbnwwfHx8fDE3NTkwNzc3NzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "wrestling coach"
     }
   ]
 }

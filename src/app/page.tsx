@@ -10,9 +10,7 @@ import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import {
   ArrowRight,
-  Calendar,
   Dumbbell,
-  ShieldCheck,
   Star,
   Users,
 } from 'lucide-react';
@@ -21,7 +19,7 @@ import { programs, faqs } from '@/lib/constants';
 
 export default function Home() {
   const heroImage = placeholderImages.find(p => p.id === 'hero-bjj');
-  const instructorImage = placeholderImages.find(p => p.id === 'instructor-pablo');
+  const instructorImage = placeholderImages.find(p => p.id === 'instructor-moon');
 
   return (
     <div className="flex flex-col">
@@ -42,10 +40,10 @@ export default function Home() {
             <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-7xl">
               Reign Supreme.
               <br />
-              <span className="text-primary">Train with a World Champion.</span>
+              <span className="text-primary">Train with World Champions.</span>
             </h1>
             <p className="mt-6 max-w-2xl mx-auto text-lg text-muted-foreground md:text-xl">
-              Unleash your potential at Reign Jiu Jitsu. Under the guidance of world-renowned instructor Professor Moon Kim, we forge champions on and off the mat.
+              Unleash your potential at Reign Jiu Jitsu. Under the guidance of our world-renowned instructors, we forge champions on and off the mat.
             </p>
             <div className="mt-10">
               <Button asChild size="lg">
@@ -78,7 +76,7 @@ export default function Home() {
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground">
-                  Learn from Professor Moon Kim, a decorated BJJ Black Belt, and his team of expert coaches.
+                  Learn from decorated BJJ Black Belts and a team of expert coaches.
                 </p>
               </CardContent>
             </Card>
@@ -164,17 +162,14 @@ export default function Home() {
           <div className="grid grid-cols-1 items-center gap-12 md:grid-cols-2">
             <div className="order-2 md:order-1">
               <h2 className="font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
-                Meet The Master
+                Meet The Instructors
               </h2>
-              <h3 className="mt-2 font-headline text-2xl font-semibold text-primary">
-                Professor Moon Kim, Head Instructor
-              </h3>
               <p className="mt-6 text-lg text-muted-foreground">
-                With a black belt and years of teaching and competition experience, Professor Moon Kim brings an unparalleled level of expertise. His teaching philosophy combines rigorous technique with a deep respect for the art of Jiu-Jitsu, creating an environment where every student can achieve their personal best.
+              Our team is led by Professor Moon Kim, whose philosophy of hard work and resilience sets the tone for our gym. Supported by a team of dedicated and experienced black and brown belts, our instructors are committed to providing the highest level of Jiu-Jitsu training in a safe and challenging environment.
               </p>
               <Button asChild size="lg" className="mt-8">
-                <Link href="/instructor">
-                  View Full Profile <ArrowRight className="ml-2" />
+                <Link href="/instructors">
+                  Meet The Full Team <ArrowRight className="ml-2" />
                 </Link>
               </Button>
             </div>
