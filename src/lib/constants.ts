@@ -75,11 +75,11 @@ export const faqs = [
     },
     {
       question: "What should I bring to my first class?",
-      answer: "For your free trial class, just wear comfortable athletic clothing like a t-shirt and shorts or leggings. We'll provide a loaner gi (the traditional uniform) if needed. Also, bring a water bottle and a positive attitude!"
+      answer: "For your trial class, just wear comfortable athletic clothing like a t-shirt and shorts or leggings. We'll provide a loaner gi (the traditional uniform) if needed. Also, bring a water bottle and a positive attitude!"
     },
     {
       question: "Where is the best BJJ gym near me?",
-      answer: "You've found it! Reign BJJ offers world-class instruction from champion Professor Moon Kim in a state-of-the-art facility. Our gym is conveniently located to serve the local community. Book a free trial to see why we are the top choice for BJJ training in the area."
+      answer: "You've found it! Reign BJJ offers world-class instruction from champion Professor Moon Kim in a state-of-the-art facility. Our gym is conveniently located to serve the local community. Book a trial to see why we are the top choice for BJJ training in the area."
     }
 ];
 

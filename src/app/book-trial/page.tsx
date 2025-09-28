@@ -45,7 +45,7 @@ export default function BookTrialPage() {
     event.preventDefault();
     toast({
       title: "Message Sent!",
-      description: "Thanks for reaching out. We'll be in touch shortly to schedule your free trial.",
+      description: "Thanks for reaching out. We'll be in touch shortly to schedule your trial.",
     });
     (event.target as HTMLFormElement).reset();
   };
@@ -128,15 +128,14 @@ export default function BookTrialPage() {
               </div>
               <div>
                 <h3 className="font-semibold">Email Us</h3>
-                <p className="text-muted-foreground">contact@reignjiujitsu.com</p>
-              </div>
+                <p className="text-muted-foreground">contact@reignjiujitsu.com</p>              </div>
             </div>
           </div>
         </div>
 
         <Card>
           <CardHeader>
-            <CardTitle className="font-headline text-2xl">Book Your Free Trial</CardTitle>
+            <CardTitle className="font-headline text-2xl">Book Your Trial</CardTitle>
             <CardDescription>
               No commitment. No experience necessary.
             </CardDescription>

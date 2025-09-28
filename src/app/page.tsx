@@ -45,24 +45,23 @@ const reviews = [
 ];
 
 export default function Home() {
-  const heroImage = placeholderImages.find((p) => p.id === 'hero-bjj');
   const facilityImage = placeholderImages.find((p) => p.id === 'program-advanced');
   const instructorImage = placeholderImages.find((p) => p.id === 'instructor-moon');
 
   return (
     <div className="flex flex-col">
       {/* Hero Section */}
-      <section id="hero" className="relative h-[60vh] min-h-[500px] w-full">
-        {heroImage && (
-          <Image
-            src={heroImage.imageUrl}
-            alt={heroImage.description}
-            fill
-            className="object-cover"
-            priority
-            data-ai-hint={heroImage.imageHint}
-          />
-        )}
+      <section id="hero" className="relative h-[60vh] min-h-[500px] w-full overflow-hidden">
+        <video
+          autoPlay
+          loop
+          muted
+          playsInline
+          className="absolute top-1/2 left-1/2 w-full h-full min-w-full min-h-full object-cover transform -translate-x-1/2 -translate-y-1/2"
+          src="/reign.gif"
+        >
+          Your browser does not support the video tag.
+        </video>
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/30 to-transparent" />
         <div className="absolute inset-0 flex flex-col items-center justify-center text-center">
           <div className="relative z-10 mx-auto max-w-4xl px-4">
@@ -77,7 +76,7 @@ export default function Home() {
             <div className="mt-10">
               <Button asChild size="lg">
                 <Link href="/book-trial">
-                  Book Your Free Trial Class <ArrowRight className="ml-2" />
+                  Book Your Trial Class <ArrowRight className="ml-2" />
                 </Link>
               </Button>
             </div>
@@ -265,7 +264,7 @@ export default function Home() {
               Get In Touch
             </h2>
             <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-              Your first class is on us. Fill out the form to book your free trial.
+              Your first class is on us. Fill out the form to book your trial class.
             </p>
           </div>
           <div className="mt-16 grid grid-cols-1 gap-16 md:grid-cols-2">
@@ -303,7 +302,7 @@ export default function Home() {
             </div>
             <Card>
               <CardHeader>
-                <CardTitle className="font-headline text-2xl">Book Your Free Trial</CardTitle>
+                <CardTitle className="font-headline text-2xl">Book Your Trial</CardTitle>
               </CardHeader>
               <CardContent>
                 <form className="space-y-6">

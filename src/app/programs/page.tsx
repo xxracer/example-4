@@ -154,7 +154,7 @@ export default function ProgramsPage() {
             </p>
             <Button asChild size="lg" className="mt-8">
                 <Link href="/book-trial">
-                  Book Your Free Trial Class
+                  Book Your Trial Class
                 </Link>
               </Button>
           </div>
