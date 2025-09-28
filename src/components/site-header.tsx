@@ -24,7 +24,7 @@ export function SiteHeader() {
       <div className="container flex h-20 items-center">
         <div className="mr-4 hidden md:flex">
           <Link href="/" className="mr-6 flex items-center space-x-2">
-            <Image src={logoUrl} alt="Reign Jiu Jitsu Logo" width={100} height={40} />
+            <Image src={logoUrl} alt="Reign Jiu Jitsu Logo" width={80} height={32} />
             <span className="hidden font-bold sm:inline-block font-headline">
             </span>
           </Link>
@@ -73,7 +73,7 @@ export function SiteHeader() {
               </SheetTrigger>
               <SheetContent side="left">
                 <Link href="/" className="mr-6 flex items-center space-x-2">
-                  <Image src={logoUrl} alt="Reign Jiu Jitsu Logo" width={100} height={40} />
+                  <Image src={logoUrl} alt="Reign Jiu Jitsu Logo" width={80} height={32} />
                 </Link>
                 <div className="mt-6 flex flex-col space-y-4">
                   {navLinks.map((link) => (
@@ -111,7 +111,7 @@ export function SiteHeader() {
               </SheetContent>
             </Sheet>
             <Link href="/" className="flex items-center space-x-2 md:hidden">
-              <Image src={logoUrl} alt="Reign Jiu Jitsu Logo" width={100} height={40} />
+              <Image src={logoUrl} alt="Reign Jiu Jitsu Logo" width={80} height={32} />
             </Link>
           </div>
           <nav className="flex items-center">

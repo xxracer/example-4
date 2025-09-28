@@ -63,7 +63,7 @@ export default function Home() {
             data-ai-hint={heroImage.imageHint}
           />
         )}
-        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/50 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/30 to-transparent" />
         <div className="absolute inset-0 flex flex-col items-center justify-center text-center">
           <div className="relative z-10 mx-auto max-w-4xl px-4">
             <h1 className="font-headline text-4xl font-bold tracking-tight text-white sm:text-5xl md:text-7xl">
