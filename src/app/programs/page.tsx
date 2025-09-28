@@ -1,0 +1,102 @@
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { placeholderImages } from '@/lib/placeholder-images';
+import { programs } from '@/lib/constants';
+import { CheckCircle } from 'lucide-react';
+import Image from 'next/image';
+import Link from 'next/link';
+import { Button } from '@/components/ui/button';
+
+const programDetails = {
+    'BJJ Fundamentals': {
+        audience: 'Beginners, white belts, those returning after a break.',
+        focus: ['Core Positions (Guard, Mount, Side Control)', 'Fundamental Submissions', 'Positional Escapes', 'Self-Defense Concepts'],
+    },
+    'Advanced Gi': {
+        audience: 'Blue belts and above, active competitors.',
+        focus: ['Advanced Sweeps and Submissions', 'Competition Strategy', 'In-depth Positional Study', 'High-Intensity Sparring'],
+    },
+    'No-Gi Grappling': {
+        audience: 'All levels welcome, ideal for wrestlers and MMA fighters.',
+        focus: ['Takedowns and Clinch Work', 'Leg Lock Systems (Entries & Defense)', 'Submission Chains', 'Pace and Cardio Conditioning'],
+    },
+    'Kids BJJ (Ages 5-12)': {
+        audience: 'Children aged 5 to 12, all experience levels.',
+        focus: ['Anti-Bullying Techniques', 'Coordination and Body Awareness', 'Discipline and Respect', 'Teamwork through BJJ Games'],
+    },
+}
+
+type ProgramTitle = keyof typeof programDetails;
+
+export default function ProgramsPage() {
+  return (
+    <div className="container mx-auto max-w-7xl px-4 py-16 sm:py-24">
+      <div className="text-center">
+        <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl">
+          Our Programs
+        </h1>
+        <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
+          A path for every practitioner. From your first day on the mats to the world championship stage.
+        </p>
+      </div>
+
+      <div className="mt-16 space-y-16">
+        {programs.map((program, index) => {
+          const details = programDetails[program.title as ProgramTitle];
+          const programImage = placeholderImages.find(p => p.id === program.imageId);
+          return (
+            <Card key={program.title} className="overflow-hidden shadow-lg">
+                <div className="grid grid-cols-1 md:grid-cols-2">
+                    <div className={`relative min-h-[300px] w-full ${index % 2 === 1 ? 'md:order-2' : ''}`}>
+                        {programImage && (
+                            <Image
+                                src={programImage.imageUrl}
+                                alt={programImage.description}
+                                fill
+                                className="object-cover"
+                                data-ai-hint={programImage.imageHint}
+                            />
+                        )}
+                    </div>
+                    <div className="p-8">
+                        <h2 className="font-headline text-3xl font-bold">{program.title}</h2>
+                        <p className="mt-4 text-lg text-muted-foreground">{program.description}</p>
+                        
+                        <div className="mt-6">
+                            <h3 className="font-semibold text-foreground">Best For:</h3>
+                            <p className="text-muted-foreground">{details.audience}</p>
+                        </div>
+                        
+                        <div className="mt-6">
+                            <h3 className="font-semibold text-foreground">Class Focus:</h3>
+                            <ul className="mt-2 space-y-2">
+                                {details.focus.map((item, idx) => (
+                                    <li key={idx} className="flex items-center gap-3">
+                                        <CheckCircle className="h-5 w-5 text-primary" />
+                                        <span className="text-muted-foreground">{item}</span>
+                                    </li>
+                                ))}
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </Card>
+          )
+        })}
+      </div>
+
+       <div className="text-center mt-20">
+            <h2 className="font-headline text-3xl font-bold tracking-tight text-foreground sm:text-4xl">
+              Ready to Begin?
+            </h2>
+            <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
+              Your first step towards mastery is just a click away.
+            </p>
+            <Button asChild size="lg" className="mt-8">
+                <Link href="/book-trial">
+                  Book Your Free Trial Class
+                </Link>
+              </Button>
+          </div>
+    </div>
+  );
+}

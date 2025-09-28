@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-bjj",
+      "description": "Two people engaged in a dynamic Brazilian Jiu-Jitsu match on a mat.",
+      "imageUrl": "https://images.unsplash.com/photo-1635962005411-cd666992d2f3?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxqaXUtaml0c3UlMjBtYXRjaHxlbnwwfHx8fDE3NTkwNzY4ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "jiu-jitsu match"
+    },
+    {
+      "id": "instructor-pablo",
+      "description": "Portrait of head instructor Pablo Silva, a confident and friendly BJJ black belt.",
+      "imageUrl": "https://images.unsplash.com/photo-1698505419829-2fed49edf06b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8bWFydGlhbCUyMGFydHMlMjBpbnN0cnVjdG9yfGVufDB8fHx8MTc1OTA3Njg4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "martial arts instructor"
+    },
+    {
+      "id": "program-fundamentals",
+      "description": "A group of BJJ students learning a basic technique in a fundamentals class.",
+      "imageUrl": "https://images.unsplash.com/photo-1612178574161-fd59b99b6894?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8QkpKJTIwY2xhc3N8ZW58MHx8fHwxNzU5MDc2ODg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "BJJ class"
+    },
+    {
+      "id": "program-advanced",
+      "description": "Two advanced BJJ practitioners sparring in gis.",
+      "imageUrl": "https://images.unsplash.com/photo-1680022550327-84d2a39c9328?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxCSkolMjBzcGFycmluZ3xlbnwwfHx8fDE3NTkwNzY4ODZ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "BJJ sparring"
+    },
+    {
+      "id": "program-nogi",
+      "description": "Two athletes grappling in a no-gi BJJ session.",
+      "imageUrl": "https://images.unsplash.com/photo-1615117972428-28de67cda58e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxncmFwcGxpbmd8ZW58MHx8fHwxNzU5MDc2ODg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "grappling"
+    },
+    {
+      "id": "program-kids",
+      "description": "A group of children having fun while learning BJJ.",
+      "imageUrl": "https://images.unsplash.com/photo-1709776193007-b3bdc198f0c2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxraWRzJTIwbWFydGlhbCUyMGFydHN8ZW58MHx8fHwxNzU5MDc2ODg2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "kids martial arts"
+    },
+    {
+      "id": "instructor-teaching",
+      "description": "Instructor Pablo Silva demonstrating a technique to a student.",
+      "imageUrl": "https://images.unsplash.com/photo-1594070429314-c5f882cd8e51?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxCSkolMjBpbnN0cnVjdGlvbnxlbnwwfHx8fDE3NTkwNzY4ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "BJJ instruction"
+    }
+  ]
 }

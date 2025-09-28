@@ -1,0 +1,55 @@
+export const navLinks = [
+  { href: '/', label: 'Home' },
+  { href: '/programs', label: 'Programs' },
+  { href: '/instructor', label: 'Instructor' },
+];
+
+export const programs = [
+  {
+    title: 'BJJ Fundamentals',
+    description:
+      'Perfect for beginners, this class covers the core concepts, positions, and techniques of Brazilian Jiu-Jitsu. Build a strong foundation for your BJJ journey in a safe and structured environment.',
+    imageId: 'program-fundamentals',
+  },
+  {
+    title: 'Advanced Gi',
+    description:
+      'For experienced practitioners, this class delves into advanced techniques, complex sequences, and competition strategies. Sharpen your skills and elevate your game with high-level training and sparring.',
+    imageId: 'program-advanced',
+  },
+  {
+    title: 'No-Gi Grappling',
+    description:
+      'Focus on the fast-paced world of No-Gi grappling. This class emphasizes wrestling, leg locks, and submission chains, adapting classic BJJ for a different ruleset and pace.',
+    imageId: 'program-nogi',
+  },
+  {
+    title: 'Kids BJJ (Ages 5-12)',
+    description:
+      'Our kids program builds discipline, confidence, and coordination in a fun and engaging way. Students learn essential self-defense skills while playing games and making new friends.',
+    imageId: 'program-kids',
+  },
+];
+
+export const faqs = [
+    {
+      question: "What is Brazilian Jiu-Jitsu (BJJ)?",
+      answer: "Brazilian Jiu-Jitsu is a martial art and combat sport based on ground fighting and submission holds. It focuses on the skill of controlling a resisting opponent in ways that force them to submit. It's often called 'the gentle art' because it uses leverage and technique over raw strength."
+    },
+    {
+      question: "Do I need to be in shape to start training BJJ?",
+      answer: "Not at all! BJJ is for everyone, regardless of fitness level. Our fundamentals classes are designed to build your fitness as you learn. You'll get in great shape by training."
+    },
+    {
+      question: "Is BJJ effective for self-defense?",
+      answer: "Absolutely. BJJ is widely considered one of the most effective martial arts for real-world self-defense, especially for smaller individuals against larger opponents. You'll learn how to control distance, de-escalate, and if necessary, neutralize a threat without throwing a single punch."
+    },
+    {
+      question: "What should I bring to my first class?",
+      answer: "For your free trial class, just wear comfortable athletic clothing like a t-shirt and shorts or leggings. We'll provide a loaner gi (the traditional uniform) if needed. Also, bring a water bottle and a positive attitude!"
+    },
+    {
+      question: "Where is the best BJJ gym near me?",
+      answer: "You've found it! Reign BJJ offers world-class instruction from champion Pablo Silva in a state-of-the-art facility. Our gym is conveniently located to serve the local community. Book a free trial to see why we are the top choice for BJJ training in the area."
+    }
+];
