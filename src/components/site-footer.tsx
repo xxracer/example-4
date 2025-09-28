@@ -9,11 +9,6 @@ export function SiteFooter() {
             © {new Date().getFullYear()} Reign BJJ. All Rights Reserved.
           </p>
         </div>
-        <div className="text-sm text-muted-foreground">
-          <Link href="/content-generator" className="hover:text-primary transition-colors">
-            Content Tools
-          </Link>
-        </div>
       </div>
     </footer>
   );
