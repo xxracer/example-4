@@ -33,7 +33,7 @@ export default function BookTrialPage() {
           Start Your Journey
         </h1>
         <p className="mt-4 max-w-2xl mx-auto text-lg text-muted-foreground">
-          Your first class is on us. Fill out the form below to book your free trial and experience the Reign BJJ difference.
+          Your first class is on us. Fill out the form below to book your free trial and experience the Reign Jiu Jitsu difference.
         </p>
       </div>
 
@@ -68,7 +68,7 @@ export default function BookTrialPage() {
               </div>
               <div>
                 <h3 className="font-semibold">Email Us</h3>
-                <p className="text-muted-foreground">contact@reignbjj.com</p>
+                <p className="text-muted-foreground">contact@reignjiujitsu.com</p>
               </div>
             </div>
           </div>

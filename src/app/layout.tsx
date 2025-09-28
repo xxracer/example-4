@@ -18,8 +18,8 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: 'Reign BJJ Authority Maximizer',
-  description: 'Train with World Champion Pablo Silva. The premier BJJ gym for all levels.',
+  title: 'Reign Jiu Jitsu',
+  description: 'Train with Professor Moon Kim. The premier BJJ gym for all levels.',
   icons: {
     icon: '/favicon.ico',
   },

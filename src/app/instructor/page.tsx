@@ -5,11 +5,10 @@ import { CheckCircle } from 'lucide-react';
 import Image from 'next/image';
 
 const achievements = [
-  '4x IBJJF World Champion (Black Belt)',
-  '3x ADCC World Championship Invitee',
-  'Pan American Champion',
-  'Brazilian National Champion',
-  '4th Degree Black Belt under Gracie Family',
+  '1st Degree Black Belt',
+  'State Certified Physical Education/Health/Science Teacher',
+  'Sports Performance Specialist',
+  'Founder of Reign Jiu Jitsu',
 ];
 
 export default function InstructorPage() {
@@ -46,17 +45,17 @@ export default function InstructorPage() {
                     <div className="relative h-96 w-full">
                         <Image
                             src={instructorImage.imageUrl}
-                            alt={instructorImage.description}
+                            alt="Professor Moon Kim"
                             fill
                             className="object-cover rounded-t-lg"
-                            data-ai-hint={instructorImage.imageHint}
+                            data-ai-hint="martial arts instructor"
                         />
                     </div>
                   )}
                   <div className="p-6">
-                    <h2 className="font-headline text-3xl font-bold">Pablo Silva</h2>
+                    <h2 className="font-headline text-3xl font-bold">Professor Moon Kim</h2>
                     <p className="mt-1 text-primary font-semibold">Head Instructor & Founder</p>
-                    <Badge className="mt-4">4th Degree Black Belt</Badge>
+                    <Badge className="mt-4">1st Degree Black Belt</Badge>
                   </div>
                 </CardContent>
               </Card>
@@ -68,16 +67,22 @@ export default function InstructorPage() {
               </h2>
               <div className="mt-6 space-y-6 text-lg text-muted-foreground">
                 <p>
-                  Pablo Silva is not just a teacher; he is a product of Jiu-Jitsu's most esteemed lineage. Awarded his black belt by the legendary Gracie family, Pablo has dedicated his life to mastering and evolving the art. His journey has taken him to the pinnacle of the sport, competing and winning on the world's biggest stages.
+                  Professor Moon is a Christian and a firm believer in the value of hard work over entitlement. He rejects the modern “everyone gets a trophy” mindset, instead instilling in his students the belief that success must be earned. His philosophy is simple but powerful: consistent effort and resilience are the true keys to growth—both on the mat and in life.
                 </p>
                 <p>
-                  His philosophy extends beyond competition. Pablo believes BJJ is a tool for personal growth, instilling discipline, resilience, and a problem-solving mindset that benefits students in all aspects of life. At Reign BJJ, he has cultivated an environment that is both demanding and supportive, pushing students to their limits while fostering a strong sense of community.
+                  A skilled Jiu Jitsu practitioner and former competitor, Professor Kim has used his deep understanding of both the sport and pedagogy to build a championship-winning team. By applying proven teaching methods to Jiu Jitsu instruction, he has created an environment where young athletes not only learn technique but develop character, confidence, and discipline. His team’s success in competition is a direct reflection of his high standards, his belief in accountability, and his ability to inspire kids to reach their full potential.
+                </p>
+                <p>
+                  Professor Moon, has been training Jiu Jitsu since 2008 and was one of Professor Pablo's first students. He began training Jiu Jitsu when he discovered how a smaller individual could easily dominate a larger opponent with the proper use of leverage and technique.
+                </p>
+                 <p>
+                  Professor Moon Kim brings over 16 years of experience teaching middle and high school students, combined with an extensive background in coaching youth sports. A dedicated educator and mentor, he is known for blending structure, discipline, and encouragement to bring out the best in his students and athletes... Professor Moon is the founder of Reign Jiu Jitsu and also a sports performance specialist with the SpeedofSport. Combining his experience in education, coaching youth sports, personal training and Jiu Jitsu. His mission is to serve the community by transforming lives through Jiu Jitsu.
                 </p>
               </div>
 
               <div className="mt-12">
                 <h3 className="font-headline text-2xl font-bold tracking-tight">
-                  Notable Achievements
+                  Qualifications
                 </h3>
                 <ul className="mt-6 space-y-4">
                   {achievements.map((item, index) => (
@@ -88,23 +93,6 @@ export default function InstructorPage() {
                   ))}
                 </ul>
               </div>
-
-              <Card className="mt-12 bg-background">
-                <CardHeader>
-                  <CardTitle className="font-headline text-2xl">
-                    Why Proper Guard Passing is Key to BJJ Dominance
-                  </CardTitle>
-                   <p className="text-sm text-muted-foreground pt-2">
-                    An insight from Head Instructor Pablo Silva.
-                  </p>
-                </CardHeader>
-                <CardContent className="space-y-4 text-muted-foreground">
-                    <p>In Brazilian Jiu-Jitsu, the guard is your fortress. But to win the battle, you must know how to systematically and efficiently dismantle your opponent's fortress. This is the art of guard passing. As a multiple-time BJJ World Champion, I can tell you that the difference between a good grappler and a great one often lies in their ability to pass the guard.</p>
-                    <p>Passing the guard isn't about brute force; it's about pressure, timing, and technique. It requires understanding leverage to nullify your opponent's attacks while advancing your own position. Whether you prefer a pressure-based pass like the over-under or a dynamic pass like the toreando, the principles remain the same: control the hips, manage the distance, and stay one step ahead.</p>
-                    <p>At Reign BJJ, we dedicate a significant portion of our curriculum to the nuances of guard passing. We break down techniques that have been proven effective at the highest levels of competition, ensuring our students can confidently approach and conquer any guard they face. To truly elevate your game and start dominating on the mat, mastering the guard pass is non-negotiable.</p>
-                    <p>Ready to learn the secrets from a world champion? Book your free trial class and let's get to work.</p>
-                </CardContent>
-              </Card>
             </div>
           </div>
         </div>

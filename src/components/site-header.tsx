@@ -3,7 +3,13 @@
 import Link from 'next/link';
 import { Button } from './ui/button';
 import { Sheet, SheetContent, SheetTrigger } from './ui/sheet';
-import { Menu, Mountain } from 'lucide-react';
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from '@/components/ui/dropdown-menu';
+import { ChevronDown, Menu, Mountain } from 'lucide-react';
 import { navLinks } from '@/lib/constants';
 import { usePathname } from 'next/navigation';
 import { cn } from '@/lib/utils';
@@ -18,24 +24,40 @@ export function SiteHeader() {
           <Link href="/" className="mr-6 flex items-center space-x-2">
             <Mountain className="h-6 w-6 text-primary" />
             <span className="hidden font-bold sm:inline-block font-headline">
-              Reign BJJ
+              Reign Jiu Jitsu
             </span>
           </Link>
           <nav className="flex items-center space-x-6 text-sm font-medium">
-            {navLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className={cn(
-                  'transition-colors hover:text-primary',
-                  pathname === link.href
-                    ? 'text-foreground'
-                    : 'text-muted-foreground'
-                )}
-              >
-                {link.label}
-              </Link>
-            ))}
+            {navLinks.map((link) =>
+              link.subLinks ? (
+                <DropdownMenu key={link.label}>
+                  <DropdownMenuTrigger className="flex items-center gap-1 transition-colors hover:text-primary focus:outline-none data-[state=open]:text-primary">
+                    {link.label}
+                    <ChevronDown className="h-4 w-4" />
+                  </DropdownMenuTrigger>
+                  <DropdownMenuContent>
+                    {link.subLinks.map((subLink) => (
+                      <DropdownMenuItem key={subLink.href} asChild>
+                        <Link href={subLink.href}>{subLink.label}</Link>
+                      </DropdownMenuItem>
+                    ))}
+                  </DropdownMenuContent>
+                </DropdownMenu>
+              ) : (
+                <Link
+                  key={link.href}
+                  href={link.href}
+                  className={cn(
+                    'transition-colors hover:text-primary',
+                    pathname === link.href
+                      ? 'text-foreground'
+                      : 'text-muted-foreground'
+                  )}
+                >
+                  {link.label}
+                </Link>
+              )
+            )}
           </nav>
         </div>
         <div className="flex flex-1 items-center justify-between space-x-2 md:justify-end">
@@ -51,31 +73,48 @@ export function SiteHeader() {
               <SheetContent side="left">
                 <Link href="/" className="mr-6 flex items-center space-x-2">
                   <Mountain className="h-6 w-6 text-primary" />
-                  <span className="font-bold font-headline">Reign BJJ</span>
+                  <span className="font-bold font-headline">Reign Jiu Jitsu</span>
                 </Link>
                 <div className="mt-6 flex flex-col space-y-4">
                   {navLinks.map((link) => (
-                    <Link
-                      key={link.href}
-                      href={link.href}
-                      className={cn(
-                        'text-lg',
-                        pathname === link.href
-                          ? 'text-foreground'
-                          : 'text-muted-foreground'
+                     <div key={link.label || link.href}>
+                      {link.subLinks ? (
+                        <div className="flex flex-col space-y-2">
+                           <p className="text-lg font-semibold">{link.label}</p>
+                           {link.subLinks.map(sublink => (
+                             <Link
+                             key={sublink.href}
+                             href={sublink.href}
+                             className="text-muted-foreground ml-4"
+                           >
+                             {sublink.label}
+                           </Link>
+                           ))}
+                        </div>
+                      ) : (
+                        <Link
+                        key={link.href}
+                        href={link.href}
+                        className={cn(
+                          'text-lg',
+                          pathname === link.href
+                            ? 'text-foreground'
+                            : 'text-muted-foreground'
+                        )}
+                      >
+                        {link.label}
+                      </Link>
                       )}
-                    >
-                      {link.label}
-                    </Link>
+                     </div>
                   ))}
                 </div>
               </SheetContent>
             </Sheet>
             <Link href="/" className="flex items-center space-x-2 md:hidden">
-                <Mountain className="h-6 w-6 text-primary" />
-                <span className="font-bold font-headline">
-                Reign BJJ
-                </span>
+              <Mountain className="h-6 w-6 text-primary" />
+              <span className="font-bold font-headline">
+                Reign Jiu Jitsu
+              </span>
             </Link>
           </div>
           <nav className="flex items-center">

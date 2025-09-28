@@ -45,7 +45,7 @@ export default function Home() {
               <span className="text-primary">Train with a World Champion.</span>
             </h1>
             <p className="mt-6 max-w-2xl mx-auto text-lg text-muted-foreground md:text-xl">
-              Unleash your potential at Reign BJJ. Under the guidance of world-renowned instructor Pablo Silva, we forge champions on and off the mat.
+              Unleash your potential at Reign Jiu Jitsu. Under the guidance of world-renowned instructor Professor Moon Kim, we forge champions on and off the mat.
             </p>
             <div className="mt-10">
               <Button asChild size="lg">
@@ -78,7 +78,7 @@ export default function Home() {
               </CardHeader>
               <CardContent>
                 <p className="text-muted-foreground">
-                  Learn from Pablo Silva, a decorated BJJ World Champion, and his team of expert coaches.
+                  Learn from Professor Moon Kim, a decorated BJJ Black Belt, and his team of expert coaches.
                 </p>
               </CardContent>
             </Card>
@@ -167,10 +167,10 @@ export default function Home() {
                 Meet The Master
               </h2>
               <h3 className="mt-2 font-headline text-2xl font-semibold text-primary">
-                Pablo Silva, Head Instructor
+                Professor Moon Kim, Head Instructor
               </h3>
               <p className="mt-6 text-lg text-muted-foreground">
-                With a black belt under the legendary Gracie family and multiple world championships to his name, Pablo Silva brings an unparalleled level of expertise. His teaching philosophy combines rigorous technique with a deep respect for the art of Jiu-Jitsu, creating an environment where every student can achieve their personal best.
+                With a black belt and years of teaching and competition experience, Professor Moon Kim brings an unparalleled level of expertise. His teaching philosophy combines rigorous technique with a deep respect for the art of Jiu-Jitsu, creating an environment where every student can achieve their personal best.
               </p>
               <Button asChild size="lg" className="mt-8">
                 <Link href="/instructor">

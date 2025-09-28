@@ -1,7 +1,30 @@
 export const navLinks = [
-  { href: '/', label: 'Home' },
-  { href: '/programs', label: 'Programs' },
-  { href: '/instructor', label: 'Instructor' },
+  {
+    label: 'Programs',
+    href: '/programs',
+    subLinks: [
+      { href: '/programs/kids', label: 'Kids Program' },
+      { href: '/programs/homeschool', label: 'Homeschool Program' },
+      { href: '/programs/adult', label: 'Adult Program' },
+      { href: '/programs/fundamentals', label: 'Fundamentals Program' },
+      { href: '/programs/competition', label: 'Competition Training' },
+      { href: '/programs/private', label: 'Private Lessons' },
+    ],
+  },
+  { href: '/schedule', label: 'Schedule' },
+  { href: '/instructor', label: 'Instructors' },
+  { href: '/facility', label: 'Our Facility' },
+  {
+    label: 'More',
+    href: '#',
+    subLinks: [
+      { href: '/affiliates', label: 'Affiliate Schools' },
+      { href: '/contact', label: 'Contact Us' },
+      { href: '/about', label: 'About / Our Method' },
+      { href: '/blog', label: 'Blog' },
+      { href: '/faq', label: 'FAQ' },
+    ],
+  },
 ];
 
 export const programs = [
@@ -50,6 +73,6 @@ export const faqs = [
     },
     {
       question: "Where is the best BJJ gym near me?",
-      answer: "You've found it! Reign BJJ offers world-class instruction from champion Pablo Silva in a state-of-the-art facility. Our gym is conveniently located to serve the local community. Book a free trial to see why we are the top choice for BJJ training in the area."
+      answer: "You've found it! Reign BJJ offers world-class instruction from champion Professor Moon Kim in a state-of-the-art facility. Our gym is conveniently located to serve the local community. Book a free trial to see why we are the top choice for BJJ training in the area."
     }
 ];
