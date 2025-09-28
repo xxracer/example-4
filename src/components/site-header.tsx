@@ -9,22 +9,23 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
-import { ChevronDown, Menu, Mountain } from 'lucide-react';
+import { ChevronDown, Menu } from 'lucide-react';
 import { navLinks } from '@/lib/constants';
 import { usePathname } from 'next/navigation';
 import { cn } from '@/lib/utils';
+import Image from 'next/image';
 
 export function SiteHeader() {
   const pathname = usePathname();
+  const logoUrl = "https://res.cloudinary.com/display97/image/upload/q_auto,fl_lossy,f_auto/6831/Logo-2021-2022-220831.png";
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-16 items-center">
+      <div className="container flex h-20 items-center">
         <div className="mr-4 hidden md:flex">
           <Link href="/" className="mr-6 flex items-center space-x-2">
-            <Mountain className="h-6 w-6 text-primary" />
+            <Image src={logoUrl} alt="Reign Jiu Jitsu Logo" width={100} height={40} />
             <span className="hidden font-bold sm:inline-block font-headline">
-              Reign Jiu Jitsu
             </span>
           </Link>
           <nav className="flex items-center space-x-6 text-sm font-medium">
@@ -72,8 +73,7 @@ export function SiteHeader() {
               </SheetTrigger>
               <SheetContent side="left">
                 <Link href="/" className="mr-6 flex items-center space-x-2">
-                  <Mountain className="h-6 w-6 text-primary" />
-                  <span className="font-bold font-headline">Reign Jiu Jitsu</span>
+                  <Image src={logoUrl} alt="Reign Jiu Jitsu Logo" width={100} height={40} />
                 </Link>
                 <div className="mt-6 flex flex-col space-y-4">
                   {navLinks.map((link) => (
@@ -111,10 +111,7 @@ export function SiteHeader() {
               </SheetContent>
             </Sheet>
             <Link href="/" className="flex items-center space-x-2 md:hidden">
-              <Mountain className="h-6 w-6 text-primary" />
-              <span className="font-bold font-headline">
-                Reign Jiu Jitsu
-              </span>
+              <Image src={logoUrl} alt="Reign Jiu Jitsu Logo" width={100} height={40} />
             </Link>
           </div>
           <nav className="flex items-center">

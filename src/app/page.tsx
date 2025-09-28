@@ -63,15 +63,15 @@ export default function Home() {
             data-ai-hint={heroImage.imageHint}
           />
         )}
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/50 to-transparent" />
         <div className="absolute inset-0 flex flex-col items-center justify-center text-center">
           <div className="relative z-10 mx-auto max-w-4xl px-4">
-            <h1 className="font-headline text-4xl font-bold tracking-tight text-foreground sm:text-5xl md:text-7xl">
+            <h1 className="font-headline text-4xl font-bold tracking-tight text-white sm:text-5xl md:text-7xl">
               Reign Supreme.
               <br />
-              <span className="text-primary">Train with Champions.</span>
+              <span className="text-white/90">Train with Champions.</span>
             </h1>
-            <p className="mt-6 max-w-2xl mx-auto text-lg text-muted-foreground md:text-xl">
+            <p className="mt-6 max-w-2xl mx-auto text-lg text-gray-200 md:text-xl">
               Unleash your potential at Reign Jiu Jitsu. Under the guidance of our world-renowned instructors, we forge champions on and off the mat.
             </p>
             <div className="mt-10">
