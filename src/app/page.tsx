@@ -45,6 +45,7 @@ const reviews = [
 ];
 
 export default function Home() {
+  const heroImage = placeholderImages.find((p) => p.id === 'hero-bjj');
   const facilityImage = placeholderImages.find((p) => p.id === 'program-advanced');
   const instructorImage = placeholderImages.find((p) => p.id === 'instructor-moon');
 
@@ -52,16 +53,16 @@ export default function Home() {
     <div className="flex flex-col">
       {/* Hero Section */}
       <section id="hero" className="relative h-[60vh] min-h-[500px] w-full overflow-hidden">
-        <video
-          autoPlay
-          loop
-          muted
-          playsInline
-          className="absolute top-1/2 left-1/2 w-full h-full min-w-full min-h-full object-cover transform -translate-x-1/2 -translate-y-1/2"
-          src="/reign.gif"
-        >
-          Your browser does not support the video tag.
-        </video>
+        {heroImage && (
+            <Image
+                src={heroImage.imageUrl}
+                alt={heroImage.description}
+                fill
+                className="object-cover"
+                data-ai-hint={heroImage.imageHint}
+                priority
+            />
+        )}
         <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/30 to-transparent" />
         <div className="absolute inset-0 flex flex-col items-center justify-center text-center">
           <div className="relative z-10 mx-auto max-w-4xl px-4">
@@ -277,7 +278,7 @@ export default function Home() {
                   </div>
                   <div>
                     <h4 className="font-semibold">Our Location</h4>
-                    <p className="text-muted-foreground">123 BJJ Street, Martial Arts City, 12345</p>
+                    <p className="text-muted-foreground">1648A S Mason Rd, Katy, Texas 77450</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
@@ -286,7 +287,7 @@ export default function Home() {
                   </div>
                   <div>
                     <h4 className="font-semibold">Call Us</h4>
-                    <p className="text-muted-foreground">(123) 456-7890</p>
+                    <p className="text-muted-foreground">713-446-6008</p>
                   </div>
                 </div>
                 <div className="flex items-start gap-4">
@@ -356,3 +357,5 @@ export default function Home() {
     </div>
   );
 }
+
+    
